@@ -29,8 +29,7 @@
    4. 시리얼 드라이버(CP210x) 다운로드 (ESP32 보드를 컴퓨터에서 인식시키려면 CP210x USB to UART 드라이버가 필요함)
 ## 2) Blink 예제
    * Blink 코드 : ESP32 보드의 내장 LED를 깜빡이게 하는 기본적인 코드
-  **실행 방법**
-   * Arduino IDE에서 "파일(File) > 예제(Examples) > 01.Basics > Blink" 선택 후 코드 업로드
+   * **실행 방법** : Arduino IDE에서 "파일(File) > 예제(Examples) > 01.Basics > Blink" 선택 후 코드 업로드
 
 
 
