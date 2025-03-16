@@ -51,25 +51,12 @@
 https://github.com/user-attachments/assets/43fb039e-164b-49b5-812e-d1df8558f7b0
 
 ## 4) Blink 기본 예제 변형 후 추가 실습
-### (1) delay(1000)에서 delay(500)으로
-> 이번엔 깃허브 위키에 올라온 코드를 이용해 봄.
-
-    // 내장 LED가 연결된 핀 번호 설정
-    int ledPin = 2; 
-
-    void setup() {
-      pinMode(ledPin, OUTPUT); // LED 핀을 출력 모드로 설정
-    }
-
-    void loop() {
-      digitalWrite(ledPin, HIGH); // LED 켜기
-      delay(500); // 0.5초 대기
-      digitalWrite(ledPin, LOW); // LED 끄기
-      delay(500); // 0.5초 대기
-    }
+1. delay(1000)에서 delay(500)으로
 
 
 
+
+https://github.com/user-attachments/assets/7ef2e1f3-4d5e-4ba9-8ab3-62444cd084ff
 
 
 
