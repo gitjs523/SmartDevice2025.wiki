@@ -30,7 +30,7 @@
 ## 2) Blink 예제
    * Blink 코드 : ESP32 보드의 내장 LED를 깜빡이게 하는 기본적인 코드
    * **실행 방법** : Arduino IDE에서 "파일(File) > 예제(Examples) > 01.Basics > Blink" 선택 후 코드 업로드
-## 3) Blink 예제 실습
+## 3) Blink 기본 예제 실습
 기본적으로 제공된 Blink 예제 코드
 ***
     // the setup function runs once when you press reset or power the board
@@ -49,6 +49,9 @@
 > delay(1000)은 1초 동안 지속됨을 의미. 내장 LED가 켜진 상태와 꺼진 상태가 각각 1초씩 유지됨.
 
 https://github.com/user-attachments/assets/43fb039e-164b-49b5-812e-d1df8558f7b0
+
+## 4) Blink 기본 예제 변형 후 추가 실습
+### (1)
 
 
 
