@@ -23,9 +23,20 @@
 # 2. 아두이노 IDE를 이용한 ESP32 실습
 ## 1) 실습 전 사전 준비
    1. Arduino IDE 2.0 설치
+
+![스크린샷_16-3-2025_234513_](https://github.com/user-attachments/assets/a482daf5-e828-4b69-ba3b-87d1f1d51eef)
+
+![스크린샷_16-3-2025_234653_](https://github.com/user-attachments/assets/e3db0b7b-6282-4cc6-a1df-3d74c3c42ae1)
+
    2. ESP32 개발환경 설정을 위해 ESP32 보드 매니저 설정
+
+![화면 캡처 2025-03-16 235051](https://github.com/user-attachments/assets/edc28e54-c55c-4e3b-96dd-988da58d762e)
+
    3. ESP32 보드 및 포트 선택
        * 보드의 경우 DOIT ESP32 DEVKIT K1를 선택
+
+![화면 캡처 2025-03-16 235449](https://github.com/user-attachments/assets/79d12ba5-457c-4df7-bc70-5d70bd0d8c11)
+
    4. 시리얼 드라이버(CP210x) 다운로드 (ESP32 보드를 컴퓨터에서 인식시키려면 CP210x USB to UART 드라이버가 필요함)
 ## 2) Blink 예제
    * Blink 코드 : ESP32 보드의 내장 LED를 깜빡이게 하는 기본적인 코드
