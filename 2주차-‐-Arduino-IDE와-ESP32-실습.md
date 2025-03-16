@@ -85,7 +85,7 @@ https://github.com/user-attachments/assets/272c7385-7a08-435c-b254-12b38ff1a18d
 
 > delay() 내부에 입력된 값이 커질수록 점멸 속도가 느려지고 작아질수록 점멸 속도가 빨라진다.
 
-3. 점멸 간격 0.3초
+3. (보너스) 점멸 간격 0.3초
 > delay(300)인 코드
 
     void setup() {
@@ -99,7 +99,7 @@ https://github.com/user-attachments/assets/272c7385-7a08-435c-b254-12b38ff1a18d
       delay(300);                      
     }
 
-
+https://github.com/user-attachments/assets/52fcabb8-e10b-44d2-af15-15715d4c3c8c
 
 
 
