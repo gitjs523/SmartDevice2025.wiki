@@ -46,6 +46,7 @@
       digitalWrite(LED_BUILTIN, LOW);   // turn the LED off by making the voltage LOW
       delay(1000);                      // wait for a second
     }
+> delay(1000)은 1초 동안 지속됨을 의미. 내장 LED가 켜진 상태와 꺼진 상태가 각각 1초씩 유지됨.
 
 https://github.com/user-attachments/assets/43fb039e-164b-49b5-812e-d1df8558f7b0
 
