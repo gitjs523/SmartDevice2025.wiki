@@ -47,8 +47,7 @@
       delay(1000);                      // wait for a second
     }
 ***
-https://github.com/user-attachments/assets/e50a16df-e7d6-49b6-b5ac-4b6900e89fb0
-
+![](https://github.com/user-attachments/assets/e50a16df-e7d6-49b6-b5ac-4b6900e89fb0)
 ***
 
 
