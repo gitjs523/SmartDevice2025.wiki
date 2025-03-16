@@ -51,12 +51,35 @@
 https://github.com/user-attachments/assets/43fb039e-164b-49b5-812e-d1df8558f7b0
 
 ## 4) Blink 기본 예제 변형 후 추가 실습
-1. delay(1000)에서 delay(500)으로
+1. 점멸 간격 0.5초
+> delay(1000)에서 delay(500)으로 변경한 코드
+  
+    void setup() {
+      pinMode(LED_BUILTIN, OUTPUT);
+    }
 
-
-
+    void loop() {
+      digitalWrite(LED_BUILTIN, HIGH);  
+      delay(500);                      
+      digitalWrite(LED_BUILTIN, LOW);   
+      delay(500);                      
+    }
 
 https://github.com/user-attachments/assets/7ef2e1f3-4d5e-4ba9-8ab3-62444cd084ff
+
+2. 점멸 간격 2초
+> delay(2000)으로 변경한 코드
+
+    void setup() {
+      pinMode(LED_BUILTIN, OUTPUT);
+    }
+
+    void loop() {
+      digitalWrite(LED_BUILTIN, HIGH);  
+      delay(2000);                      
+      digitalWrite(LED_BUILTIN, LOW);   
+      delay(2000);                      
+    }
 
 
 
