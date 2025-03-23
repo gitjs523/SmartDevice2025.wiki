@@ -29,3 +29,22 @@
     * GND(접지) :  GND
 
 ![](https://private-user-images.githubusercontent.com/29499419/417438874-984c074a-5a42-45c4-8723-96ab3fed730d.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NDI3MjU3MzUsIm5iZiI6MTc0MjcyNTQzNSwicGF0aCI6Ii8yOTQ5OTQxOS80MTc0Mzg4NzQtOTg0YzA3NGEtNWE0Mi00NWM0LTg3MjMtOTZhYjNmZWQ3MzBkLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNTAzMjMlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjUwMzIzVDEwMjM1NVomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWJhOWNiYTcxZGZhZGY5OThhZDU4NzFiN2I0NTkyNzFlYThkZDlhNmE2ZDg2YTFiMTEyMjE4NTU5MDlkNjJjNTcmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0In0.jBayJRB0IukIIENt9tw7P2OKX6GtWTpS9qv6wrre4PQ)
+
+* 연결된 LED의 점멸 상태 변환 주기 : 1초
+* **코드 내용**
+
+
+***
+
+    const int ledPin = 4; // D4 핀에 LED 연결
+
+    void setup() {
+      pinMode(ledPin, OUTPUT);
+    }
+
+    void loop() {
+      digitalWrite(ledPin, HIGH);  // LED ON
+      delay(1000); // 1초 동안 유지
+      digitalWrite(ledPin, LOW);  // LED OFF
+      delay(1000); 
+    }
