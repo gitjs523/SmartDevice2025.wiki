@@ -32,10 +32,7 @@
 
 * 연결된 LED의 점멸 상태 변환 주기 : 1초
 * **코드 내용**
-
-
 ***
-
     const int ledPin = 4; // D4 핀에 LED 연결
 
     void setup() {
@@ -49,8 +46,59 @@
       delay(1000); 
     }
 
-
-
 https://github.com/user-attachments/assets/ac726097-c930-47de-88a1-e11dc127c04d
 
+## (2) 디지털 입력 (버튼 제어)
+* 버튼 입력을 통해 LED를 제어한다.
+**회로 연결**
+* LED 모듈
+    * S(신호) : D4
+    * VCC(전원) : 3.3V
+    * GND(접지) :  GND
+* 버튼 모듈
+    * S : D33
+    * VCC : 3.3V
+    * GND : GND
 
+![](https://private-user-images.githubusercontent.com/29499419/417441468-7351f49c-7a3c-42ec-b607-59a6af683168.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NDI3MjU3MzUsIm5iZiI6MTc0MjcyNTQzNSwicGF0aCI6Ii8yOTQ5OTQxOS80MTc0NDE0NjgtNzM1MWY0OWMtN2EzYy00MmVjLWI2MDctNTlhNmFmNjgzMTY4LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNTAzMjMlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjUwMzIzVDEwMjM1NVomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWY2NjdhNDFiZDk1MjEwZjdjMGVhMWE5MDczYThkNTcxMTg1MGEyYzdkZmYyZTAxNTk1NmI3OTc2OWIwOWVkMzMmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0In0.PINx_yWI9r59SJVH7gVoA10AM433y42CvTW_Nd-MqGQ)
+
+### A. 버튼을 누르면 켜지게 만들기
+* 참고 할 점
+***
+    const int ledPin = 4;
+    const int buttonPin = 33;
+    int buttonState = 0;
+
+    void setup() {
+      pinMode(ledPin, OUTPUT);
+      pinMode(buttonPin, INPUT);
+    }
+
+    void loop() {
+      buttonState = digitalRead(buttonPin);
+      digitalWrite(ledPin, buttonState);
+    }
+
+> 깃허브 강의 자료에 나와 있는 이 코드를 적용하면 LED는 기본적으로 켜져 있고 버튼을 눌러야 꺼진다.
+> 따라서 'digitalWrite(ledPin, buttonState);' 문장에서 'buttonState'에 느낌표를 추가하여 '!buttonState'로 바꾼다.
+
+
+    const int ledPin = 4;
+    const int buttonPin = 33;
+    int buttonState = 0;
+
+    void setup() {
+      pinMode(ledPin, OUTPUT);
+      pinMode(buttonPin, INPUT);
+    }
+
+    void loop() {
+      buttonState = digitalRead(buttonPin);
+      digitalWrite(ledPin, !buttonState);
+    }
+
+
+https://github.com/user-attachments/assets/0b89e6e9-4361-4f59-b77a-7fdfd10678cf
+
+
+### B. 버튼을 눌러야 꺼지게 만들기
