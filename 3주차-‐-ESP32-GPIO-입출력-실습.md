@@ -97,8 +97,22 @@ https://github.com/user-attachments/assets/ac726097-c930-47de-88a1-e11dc127c04d
       digitalWrite(ledPin, !buttonState);
     }
 
-
 https://github.com/user-attachments/assets/0b89e6e9-4361-4f59-b77a-7fdfd10678cf
 
-
 ### B. 버튼을 눌러야 꺼지게 만들기
+* 아까 '!'를 추가하여 변형했던 강의자료의 코드를 이번에는 변형시키지 않고 그대로 작성한다. 
+> 코드 내용
+
+    const int ledPin = 4;
+    const int buttonPin = 33;
+    int buttonState = 0;
+
+    void setup() {
+      pinMode(ledPin, OUTPUT);
+      pinMode(buttonPin, INPUT);
+    }
+
+    void loop() {
+      buttonState = digitalRead(buttonPin);
+      digitalWrite(ledPin, buttonState);
+    }
