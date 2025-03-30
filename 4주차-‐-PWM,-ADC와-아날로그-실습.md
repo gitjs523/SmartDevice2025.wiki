@@ -21,3 +21,25 @@
 ![](https://private-user-images.githubusercontent.com/29499419/426831607-cdbcd5db-a548-444c-8adf-af87d34459b2.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NDMzMzYyNDksIm5iZiI6MTc0MzMzNTk0OSwicGF0aCI6Ii8yOTQ5OTQxOS80MjY4MzE2MDctY2RiY2Q1ZGItYTU0OC00NDRjLThhZGYtYWY4N2QzNDQ1OWIyLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNTAzMzAlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjUwMzMwVDExNTkwOVomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTQ4ZmZmYmIxMmM1NTUxMjNkZTM2N2MyZjVhNGRlZWFjZjM2ZGQwOGJhZTk0M2E3OTEzZmZhZmFmMDUzMTJiODEmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0In0.fBx3LDnWh8R7htwvHTSoI4_O34Fj4Yxhu9S57LsTVhY)
 
 ![](https://private-user-images.githubusercontent.com/29499419/426831698-1091a332-ca6b-4e61-861f-285098b998aa.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NDMzMzYyNDksIm5iZiI6MTc0MzMzNTk0OSwicGF0aCI6Ii8yOTQ5OTQxOS80MjY4MzE2OTgtMTA5MWEzMzItY2E2Yi00ZTYxLTg2MWYtMjg1MDk4Yjk5OGFhLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNTAzMzAlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjUwMzMwVDExNTkwOVomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWI5NmE2YWUzYzc2N2QxZGIxOWVkOTJmOGY0Yjk5NTBiOTc4MGFlMzg1ODk1NzE5OTU4NmExYzU0NGFiNWMwZDMmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0In0.iQcEBPWeR6u_a0pcwLflPxUQIFiRHM0_CgAhBeyUexY)
+# 2. ADC
+## (2) ADC란?
+* ADC(Analog-to-Digital Converter): 아날로그-디지털 변환기
+* 아날로그 신호(전압)을 디지털 값으로 변환하는 장치
+* ESP32는 최대 18개의 ADC 입력 채널 제공
+* 센서 데이터 측정, 신호 처리, 전압 감지 등 사용
+## (3) ADC의 특징
+* ADC1: 8개 채널 (GPIO 32-GPIO 39 핀)
+* ADC2: 10개 채널 (GPIO 0, 2, 4, 12, 13, 14, 15, 25, 26, 27 핀)
+* 분해능(Resolution): 기본 12비트(0~4095 값 출력, 설정 가능)
+* 입력 전압 범위: 기본 0 ~ 3.3V (조정 가능)
+* 노이즈 영향이 크므로(아날로그의 특징) 평균값 필터링 필요
+* ADC1 채널은 Wi-Fi 동작과 무관하게 사용 가능
+* ADC2 채널은 Wi-Fi 사용 시 충돌 발생 가능
+* GPIO 34~ 39는 입력 전용
+
+
+
+
+
+
+
