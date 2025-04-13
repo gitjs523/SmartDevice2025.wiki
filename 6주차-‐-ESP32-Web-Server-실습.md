@@ -25,8 +25,45 @@ ESP32는 강력한 Wi-Fi 기능을 내장하여 무선 네트워크에 연결하
 * 웹서버는 클라이언트(브라우저)의 요청을 받아 웹페이지를 제공하는 역할을 수행
 * ESP32는 간단한 웹서버를 구동해 다양한 센서 정보 제공 및 제어가 가능
 ## (1) 간단한 웹서버 구축
+* 실습 전 주의사항
+    * 스마트폰의 핫스팟을 이용하여 ESP32를 AP에 연결하고 동시에 같은 스마트폰의 브라우저로 ESP32 웹서버에 접속은 안될 수 있다.
+    * 노트북, ESP32를 스마트폰으로 실행한 동일한 핫스팟에 연결한다.
+> 사용한 코드
+```
+#include <WiFi.h>
+#include <WebServer.h>
 
+const char* ssid = "YourSSID";
+const char* password = "YourPassword";
 
+WiFiServer server(80);
+
+void setup() {
+  Serial.begin(115200);
+  WiFi.begin(ssid, password);
+
+  while (WiFi.status() != WL_CONNECTED) {
+    delay(1000);
+    Serial.println("Connecting...");
+  }
+
+  Serial.println(WiFi.localIP());
+  server.begin();
+}
+
+void loop() {
+  WiFiClient client = server.available();
+  if (client) {
+    client.println("Hello from ESP32!");
+    delay(10);
+    client.stop();
+  }
+}
+```
+
+![image](https://github.com/user-attachments/assets/0c8f50c9-0d2e-4769-9966-5959f8b0ec40)
+
+![image](https://github.com/user-attachments/assets/ead904a4-d7c7-4d7f-992c-e98d135272f2)
 
 
 
