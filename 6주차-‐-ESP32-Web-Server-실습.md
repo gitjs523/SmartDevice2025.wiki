@@ -66,7 +66,6 @@ void loop() {
 ![image](https://github.com/user-attachments/assets/ead904a4-d7c7-4d7f-992c-e98d135272f2)
 
 ## (2) 내장 LED를 제어하는 웹서버 실습
-* 필요 라이브러리: ESPAsyncWebServer (dvarrel 제작)
 * HTML 파일에 %STATE%, %BUTTON%을 사용해 LED 상태 실시간 표시
 * 상태에 따라 버튼과 텍스트 자동 갱신
 
