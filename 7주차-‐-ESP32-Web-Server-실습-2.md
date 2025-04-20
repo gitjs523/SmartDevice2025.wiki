@@ -48,7 +48,7 @@ void loop() {
 ### 실행 결과
 ![image](https://github.com/user-attachments/assets/8f9f9fa2-b884-46b4-b4be-661036f07a80)
 
-## (2) DHT11 온습도 표시 웹서버
+## (2) DHT11 온습도 표시 웹서버(TEXT 모드)
 * 방금 측정한 온도와 습도를 웹서버에서 표시하기
 * 주의 사항
     * 필요 시 'charset=utf-8' 이용하기
@@ -143,6 +143,8 @@ void loop() {
 ```
 ### 실행 결과
 ![image](https://github.com/user-attachments/assets/3b8fa31e-28f3-4f7c-b474-c38a2a570659)
+
+## (3) DHT11 온습도 표시 웹서버(html, CSS 적용)
 
 
 
