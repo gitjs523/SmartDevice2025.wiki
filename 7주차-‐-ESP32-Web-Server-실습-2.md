@@ -49,7 +49,7 @@ void loop() {
 ![image](https://github.com/user-attachments/assets/8f9f9fa2-b884-46b4-b4be-661036f07a80)
 
 ## (2) DHT11 온습도 표시 웹서버(TEXT 모드)
-* 방금 측정한 온도와 습도를 웹서버에서 표시하기
+* 방금 측정한 온도와 습도를 웹서버에서 TEXT 모드로 표시하기
 * 주의 사항
     * 필요 시 'charset=utf-8' 이용하기
     * 웹 서버에서 글자 깨짐 현상 발생 시 코드 'request->send(200, "text/plain", msg)'를 'request->send(200, "text/plain; charset=utf-8", msg)' 로 바꾸기
@@ -62,19 +62,15 @@ void loop() {
 #include <Adafruit_Sensor.h>
 #include <DHT.h>
 
-// Wi-Fi 정보 입력
 const char* ssid = "네트워크_SSID";
 const char* password = "네트워크_비밀번호";
 
-// DHT 센서 설정
 #define DHTPIN 18
 #define DHTTYPE DHT11
 DHT dht(DHTPIN, DHTTYPE);
 
-// 웹서버 객체 생성
 AsyncWebServer server(80);
 
-// 온도 읽기 함수
 String readDHTTemperature() {
   float t = dht.readTemperature();
   if (isnan(t)) {
@@ -87,7 +83,6 @@ String readDHTTemperature() {
   }
 }
 
-// 습도 읽기 함수
 String readDHTHumidity() {
   float h = dht.readHumidity();
   if (isnan(h)) {
@@ -104,7 +99,6 @@ void setup() {
   Serial.begin(115200);
   dht.begin();
 
-  // Wi-Fi 연결
   Serial.print("Wi-Fi 연결 중: ");
   Serial.println(ssid);
   WiFi.begin(ssid, password);
@@ -115,7 +109,6 @@ void setup() {
   Serial.println("\nWi-Fi 연결됨. IP 주소:");
   Serial.println(WiFi.localIP());
 
-  // 루트 페이지: 텍스트로 온습도 정보 출력
   server.on("/", HTTP_GET, [](AsyncWebServerRequest *request){
     String msg = "=== ESP32 온습도 정보 ===\n";
     msg += "온도: " + readDHTTemperature() + " °C\n";
@@ -124,12 +117,10 @@ void setup() {
     request->send(200, "text/plain; charset=utf-8", msg);
   });
 
-  // 온도 전용 요청 처리
   server.on("/temperature", HTTP_GET, [](AsyncWebServerRequest *request){
     request->send(200, "text/plain; charset=utf-8", readDHTTemperature());
   });
 
-  // 습도 전용 요청 처리
   server.on("/humidity", HTTP_GET, [](AsyncWebServerRequest *request){
     request->send(200, "text/plain; charset=utf-8", readDHTHumidity());
   });
@@ -145,6 +136,9 @@ void loop() {
 ![image](https://github.com/user-attachments/assets/3b8fa31e-28f3-4f7c-b474-c38a2a570659)
 
 ## (3) DHT11 온습도 표시 웹서버(html, CSS 적용)
+* 이번엔 온도와 습도를 웹서버에서 HTML과 CSS를 이용하여 표시하기
+
+> 사용한 코드
 
 
 
