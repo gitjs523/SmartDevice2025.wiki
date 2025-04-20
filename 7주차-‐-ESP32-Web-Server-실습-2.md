@@ -304,5 +304,10 @@ void loop(){
 
 ![image](https://github.com/user-attachments/assets/000d6ef7-7333-4f5f-9d28-7a40a356b951)
 
+## (4) Ngrok을 이용하여 서버 외부 접속
+
+![image](https://github.com/user-attachments/assets/04a28df1-5b9e-443a-9341-9a40048137be)
+
+
 
 
