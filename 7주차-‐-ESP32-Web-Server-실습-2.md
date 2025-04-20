@@ -135,10 +135,174 @@ void loop() {
 ### 실행 결과
 ![image](https://github.com/user-attachments/assets/3b8fa31e-28f3-4f7c-b474-c38a2a570659)
 
+
 ## (3) DHT11 온습도 표시 웹서버(html, CSS 적용)
 * 이번엔 온도와 습도를 웹서버에서 HTML과 CSS를 이용하여 표시하기
 
 > 사용한 코드
+```
+#include <WiFi.h>
+#include <AsyncTCP.h>
+#include <ESPAsyncWebServer.h>
+#include <Adafruit_Sensor.h>
+#include <DHT.h>
+
+const char* ssid = "YourSSID";
+const char* password = "YourPassword";
+
+#define DHTPIN 18
+
+#define DHTTYPE    DHT11
+DHT dht(DHTPIN, DHTTYPE);
+
+AsyncWebServer server(80);
+
+String readDHTTemperature() {
+  float t = dht.readTemperature();
+  if (isnan(t)) {
+    Serial.println("DHT 센서에서 읽기 실패!");
+    return "--";
+  }
+  else {
+    Serial.println(t);
+    return String(t);
+  }
+}
+
+String readDHTHumidity() {
+  float h = dht.readHumidity();
+  if (isnan(h)) {
+    Serial.println("DHT 센서에서 읽기 실패!");
+    return "--";
+  }
+  else {
+    Serial.println(h);
+    return String(h);
+  }
+}
+
+const char index_html[] PROGMEM = R"rawliteral(
+<!DOCTYPE HTML>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" 
+    href="https://use.fontawesome.com/releases/v5.7.2/css/all.css" 
+    integrity=
+    "sha384-fnmOCqbTlWIlj8LyTjo7mOUStjsKC4pOpQbqyi7RrhN7udi9RwhKkMHpvLbHG9Sr" 
+    crossorigin="anonymous">
+  <style>
+    html {
+      font-family: Arial;
+      display: inline-block;
+      margin: 0px auto;
+      text-align: center;
+    }
+    h2 { font-size: 3.0rem; }
+    p { font-size: 3.0rem; }
+    .units { font-size: 1.2rem; }
+    .dht-labels {
+      font-size: 1.5rem;
+      vertical-align: middle;
+      padding-bottom: 15px;
+    }
+  </style>
+</head>
+<body>
+  <h2>ESP32 DHT Server</h2>
+  <p>
+    <i class="fas fa-thermometer-half" style="color:#059e8a;"></i>
+    <span class="dht-labels">온도</span>
+    <span id="temperature">%TEMPERATURE%</span>
+    <sup class="units">&deg;C</sup>
+  </p>
+  <p>
+    <i class="fas fa-tint" style="color:#00add6;"></i>
+    <span class="dht-labels">습도</span>
+    <span id="humidity">%HUMIDITY%</span>
+    <sup class="units">&percnt;</sup>
+  </p>
+</body>
+<script>
+setInterval(function() {
+  // XMLHttpRequest 객체를 사용하여 "/temperature" 엔드포인트로 GET 요청을 전송
+  var xhttp = new XMLHttpRequest();
+  xhttp.onreadystatechange = function() {
+    if (this.readyState == 4 && this.status == 200) {
+      // 요청이 완료되고 성공적인 응답을 받았을 때, 온도 값을 업데이트합니다.
+      document.getElementById("temperature").innerHTML = this.responseText;
+    }
+  };
+  xhttp.open("GET", "/temperature", true);
+  xhttp.send();
+}, 2000); // 2초 간격으로 업데이트합니다.
+
+setInterval(function() {
+  // XMLHttpRequest 객체를 사용하여 "/humidity" 엔드포인트로 GET 요청을 전송
+  var xhttp = new XMLHttpRequest();
+  xhttp.onreadystatechange = function() {
+    if (this.readyState == 4 && this.status == 200) {
+      // 요청이 완료되고 성공적인 응답을 받았을 때, 습도 값을 업데이트합니다.
+      document.getElementById("humidity").innerHTML = this.responseText;
+    }
+  };
+  xhttp.open("GET", "/humidity", true);
+  xhttp.send();
+}, 2000); //2초 간격으로 업데이트합니다.
+</script>
+</html>
+)rawliteral";
+
+String processor(const String& var){
+  if(var == "TEMPERATURE"){
+    return readDHTTemperature();
+  }
+  else if(var == "HUMIDITY"){
+    return readDHTHumidity();
+  }
+    return String();
+}
+
+void setup(){
+  Serial.begin(115200);
+
+  dht.begin();
+
+  WiFi.begin(ssid, password);
+  while (WiFi.status() != WL_CONNECTED) {
+    delay(1000);
+    Serial.println("Wi-Fi에 연결 중...");
+}
+
+Serial.println(WiFi.localIP());
+
+server.on("/", HTTP_GET, [](AsyncWebServerRequest *request){
+  request->send_P(200, "text/html", index_html, processor);
+});
+
+server.on("/temperature", HTTP_GET, [](AsyncWebServerRequest *request){
+  request->send_P(200, "text/plain", readDHTTemperature().c_str());
+});
+
+server.on("/humidity", HTTP_GET, [](AsyncWebServerRequest *request){
+  request->send_P(200, "text/plain", readDHTHumidity().c_str());
+});
+
+server.begin();
+}
+
+void loop(){
+}
+```
+### 실행 결과
+* 웹 서버
+
+![192 168 196 157 - Chrome 2025-04-20 오후 9_57_37](https://github.com/user-attachments/assets/520aa05d-7885-4eb3-8431-78ac2196bfd3)
+
+* 시리얼 모니터(추가)
+
+![image](https://github.com/user-attachments/assets/000d6ef7-7333-4f5f-9d28-7a40a356b951)
 
 
 
