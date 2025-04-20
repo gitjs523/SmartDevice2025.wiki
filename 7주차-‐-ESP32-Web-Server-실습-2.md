@@ -305,9 +305,21 @@ void loop(){
 ![image](https://github.com/user-attachments/assets/000d6ef7-7333-4f5f-9d28-7a40a356b951)
 
 ## (4) Ngrok을 이용하여 서버 외부 접속
+1. Ngrok 사이트에 가입 후 다운로드
+2. Ngrok 인증키 복사
 
 ![image](https://github.com/user-attachments/assets/04a28df1-5b9e-443a-9341-9a40048137be)
 
+3. 프롬프트 창에서 ngrok config add-authtoken $YOUR_AUTHTOKEN으로 인증키 값 저장
 
+![image](https://github.com/user-attachments/assets/e9026a5a-9432-4c3e-9335-bd000d10e3a7)
+
+4. Ngrok 실행 후 ngrok tcp http "ESP32에서 할당되는 IP주소" :80 입력 후 URL 생성
+
+![C__Users_JiSungOh_Downloads_ngrok-v3-stable-windows-amd64_ngrok exe - ngrok  http 192 168 196 157_80 2025-04-20 오후 10_52_12](https://github.com/user-attachments/assets/837bf27d-e604-44dd-801b-400de79af8d8)
+
+5. 다른 기기(스마트폰)에서 생성된 URL을 통해 웹서버 접속 실행 결과
+
+![KakaoTalk_20250420_225319227](https://github.com/user-attachments/assets/ebb9b18b-82ad-4bf8-a8a9-c543c2646712)
 
 
