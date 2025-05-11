@@ -81,6 +81,7 @@ https://github.com/user-attachments/assets/45a6d9d2-1635-478b-9d44-3ee6810ec7f2
 
 
 ## (2) 초음파 센서 데이터 MQTT로 Publish
+* 목표: 초음파 센서로 거리 측정한 값을 MQTT Explorer에서 확인해보기
 ### 준비사항
 * 라이브러리 설치: [PubSubClient by Nick O’Leary]
 * WiFi 정보 설정: SSID, PASSWORD 수정
@@ -207,6 +208,37 @@ https://github.com/user-attachments/assets/fc52b4ee-c808-4808-94e5-d72a03f2c641
 
 ![image](https://github.com/user-attachments/assets/d2474abc-c4e6-42bf-81ce-32dedc85dd82)
 
+
+
+## (3) 능동 부저 제어
+* 준비물:
+    * ESP32
+    * ESP32 확장 쉴드
+    * 능동 부저: 전기 신호를 주면 소리가 나는 장치
+
+> 사용한 코드
+
+```
+const int buzzerPin = 2; //led 핀 번호 설절
+ 
+void setup (){
+  pinMode (buzzerPin,OUTPUT );//buzzerPin 을 출력으로 설정
+}
+ 
+void loop (){
+  digitalWrite (buzzerPin, HIGH ); //buzzerPin 에 HIGH 값 쓰기
+  delay (500 ); // 0.5 초 기다리기
+  digitalWrite (buzzerPin, LOW ); //buzzerPin 에 LOW 값 쓰기
+  delay (1000 ); // 1 초 기다리기
+}
+```
+### 실행결과
+
+
+https://github.com/user-attachments/assets/c35cd335-5b7b-4484-ae65-ca2e281730c8
+
+
+(4) 능동 부저 만들기
 
 
 
