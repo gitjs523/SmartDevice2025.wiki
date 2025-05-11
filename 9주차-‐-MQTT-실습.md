@@ -75,7 +75,14 @@ void loop() {
 * 손을 초음파 센서에 가까이 위치해보며 거리 측정
 ### 실행 결과
 
-![image](https://github.com/user-attachments/assets/c78bc930-80a5-4b90-8579-8cbabb4f80d9)
+
+https://github.com/user-attachments/assets/45a6d9d2-1635-478b-9d44-3ee6810ec7f2
+
+![image](https://github.com/user-attachments/assets/9cb17866-aa23-4818-a513-3e6fa9d6432f)
+
+
+
+## (2) 초음파 센서 데이터 MQTT로 Publish
 
 
 
