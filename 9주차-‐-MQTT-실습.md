@@ -201,10 +201,9 @@ float readUltrasonicSensor() {
 
 ### 실행 결과
 
-
 https://github.com/user-attachments/assets/fc52b4ee-c808-4808-94e5-d72a03f2c641
 
-
+> 손을 가까이 하자 그래프의 값이 대체로 낮아졌다
 
 ![image](https://github.com/user-attachments/assets/d2474abc-c4e6-42bf-81ce-32dedc85dd82)
 
