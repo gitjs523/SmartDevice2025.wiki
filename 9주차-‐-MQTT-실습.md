@@ -1,5 +1,5 @@
 # 1. MQTT 개요
-## 1-1. MQTT란?
+## (1) MQTT란?
 * MQTT: Message Queuing Telemetry Transport. 사물 인터넷(IoT)응용 프로그램과 머신 투 머신(Machine-to-Machine) 통신을 위해 고안된 경량 메시지 통신 프로토콜.
 * 발행(Publish) 와 구독(Subscribe) 기반으로 동작
 * 낮은 대역폭, 높은 신뢰성, 적은 전력 소비가 필요한 환경에 최적화
@@ -9,19 +9,19 @@
     * 스마트 홈(조명, 온도 제어)
     * 차량 상태 모니터링
     * 웨어러블 기기
-## 1-2. MQTT의 통신 구조
+## (2) MQTT의 통신 구조
 * 통신 구조: [Publisher] → [Broker] → [Subscriber]
     * Publisher: 특정 토픽에 메시지 발행
     * Broker: 메시지를 수신 후 구독자에게 전달
     * Subscriber: 관심 있는 토픽 구독하고 메시지 수신
-## 1-3. MQTT의 특징
+## (3) MQTT의 특징
 1. 경량 프로토콜: 최소한의 네트워크 트래픽
 2. 항상 연결 상태 유지: 장기 연결 기반 통신 지원
 3. 빠른 반응성: 실시간 데이터 전달 가능
 4. 저전력 소모: 배터리 기반 기기에 적합
 5. QoS(Quality of Service) 제공: 신뢰성 있는 데이터 전송 설정 가능
 6. 확장성: 수백만 개의 디바이스에 연결 가능
-## 1-4. MQTT 관련 용어
+## (4) MQTT 관련 용어
 * Client: MQTT 통신에 참여하는 장치 또는 프로그램
 * Broker: 클라이언트 간 메시지 중계 서버
 * Publish: 토픽에 메시지를 보내는 행위
