@@ -240,6 +240,7 @@ https://github.com/user-attachments/assets/c35cd335-5b7b-4484-ae65-ca2e281730c8
 
 (4) 능동 부저 만들기
 
+![image](https://github.com/user-attachments/assets/3dcd8ea0-6a1b-42d6-b932-771fee6ec202)
 
 
 
