@@ -12,8 +12,25 @@
     * 실시간 데이터 처리: 데이터 변경을 클라이언트에 실시간으로 반영
     * 크로스 플랫폼 지원: Android, iOS, 웹 등 다양한 플랫폼 지원
     * 구글 생태계와의 통합: Google Cloud, Analytics, AdMob 등과 손쉽게 연동
+    * Firebase Hosting을 통해 전 세계 어디서나 접근 가능
+## (2) Firebase와 IoT(사물인터넷)
+* Firebase는 IoT 데이터 수집 및 시각화에 매우 적합함
+    * 적용 예시: ESP32의 센서 데이터 실시간 저장 및 웹 차트로 시각화
+* 복잡한 서버 인프라 없이도 실시간 모니터링 앱 구축 가능
+
 ## (2) Firebase 프로젝트 설정
 1. Firebase 홈페이지 접속하여 계정 로그인
 2. ‘프로젝트 만들기’ 클릭
-3. 프로젝트 이름 설정
-4. 기본 설정 완료
+3. 프로젝트 이름 설정 ("이 프로젝트에서 Google 애널리틱스 사용 설정" 하지 않음)
+4. 빌드 > Realtime Database 섹션 이동 후, "데이터베이스 만들기"를 클릭
+5. 데이터베이스 서버의 위치를 설정하고 테스트 모드로 사용 설정
+6. 데이터베이스의 URL을 확인 후 Database의 읽기, 쓰기 규칙을 설정
+
+![image](https://github.com/user-attachments/assets/4ef46920-2956-4b17-84bb-b4a8a27559c4)
+
+7. 빌드 → Authentication 섹션으로 이동, 시작하기를 클릭
+8. 익명(Anonymous) 방식을 선택하고 사용 설정 On
+9. 프로젝트 설정으로 이동. 탭에서 웹 API키를 확인 후 복사
+10. 아두이노에서 라이브러리 “Firebase ESP32 Client (by Mobizt)”를 검색하고 설치
+
+
