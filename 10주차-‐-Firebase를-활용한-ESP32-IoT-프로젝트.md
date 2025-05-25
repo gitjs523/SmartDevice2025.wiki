@@ -37,6 +37,7 @@
 ## (1) ESP 코드 구현 (LED 기본 제어) 실습
 * Firebase 프로젝트를 만들어 사전 준비한 것을 토대로 실습 시작
 * 제공 받은 코드를 이용한 기본적인 LED 제어 실습
+* 프로젝트의 'Realtime Database'에서 'ledState' 값에 0을 넣으면 파란색 내장 LED가 꺼지고, 1을 넣으면 LED가 켜진다.
 
 > 사용한 코드
 
@@ -158,7 +159,12 @@ void loop() {
 
 ```
 ### 실행결과
-* 실험 진행이 안되었음. 
+
+
+https://github.com/user-attachments/assets/a737e5ab-9aed-4d8c-a138-817d31ad34df
+
+
+
 
 
 
