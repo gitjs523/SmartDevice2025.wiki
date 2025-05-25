@@ -50,8 +50,8 @@
 #include "addons/RTDBHelper.h"
 
 // Firebase 설정
-#define FIREBASE_HOST "your_firebase_host"
-#define FIREBASE_AUTH "your_firebase_auth"
+#define FIREBASE_HOST "your_firebase_url"  // url 주소를 입력
+#define FIREBASE_AUTH "your_firebase_api"   // API 키 값을 입력
 #define WIFI_SSID "your_wifi_ssid"
 #define WIFI_PASSWORD "your_wifi_password"
 
@@ -155,6 +155,7 @@ void loop() {
     }
   }
 }
+
 ```
 ### 실행결과
 * 실험 진행이 안되었음. 
