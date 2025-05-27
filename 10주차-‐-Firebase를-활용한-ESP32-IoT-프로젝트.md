@@ -160,22 +160,12 @@ void loop() {
 ```
 ### 실행결과
 
-
 https://github.com/user-attachments/assets/a737e5ab-9aed-4d8c-a138-817d31ad34df
-
-
-
-
-
-
-
-
-
-
 
 
 ## (2) 빛 감지 센서 값 수집 및 로깅 (조도 센서로 인한 빛 감지) 실습
 * 조도 센서를 이용한 실습
+* 조도 센서가 감지한 값이 시리얼 모니터에 출력됨.
 
 > 사용한 코드
 ```
@@ -194,15 +184,11 @@ void loop() {
   delay(500);
 }
 ```
+### 실행 결과
 
+https://github.com/user-attachments/assets/51bac423-e5ad-44bc-b5c1-f1527a2544ad
 
-
-
-
-
-
-
-
+![image](https://github.com/user-attachments/assets/e6480dca-2bf8-4827-bc8d-d8888f079d90)
 
 
 
