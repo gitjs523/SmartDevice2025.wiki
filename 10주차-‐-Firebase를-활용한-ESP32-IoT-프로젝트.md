@@ -351,6 +351,8 @@ void loop() {
 2. "<script> 태그 사용" 선택 후 아래에 있는 코드 script 카피한다.
 3. 제공 받은 index.html 파일을 마이크로소프트 엣지나 구글 크롬 등으로 실행하여 나오는 페이지에서 'Ctrl + U'키로 웹페이지 원본 코드를 확보한다.
 
+* 그래프가 그려져 있지 않은 원본 페이지
+
 ![image](https://github.com/user-attachments/assets/e813f660-8463-4126-93f9-d2699271fa96)
 
 ![image](https://github.com/user-attachments/assets/ca548d3d-f4c5-4922-8dbf-a42e9594d4d6)
@@ -359,7 +361,7 @@ void loop() {
 5. 작성한 코드를 index.html로 저장한다.
 6. 저장한 index.html을 실행하면 그래프가 그려져 있다.
 
-> 웹페이지 코드
+> 웹페이지 코드(복사한 스크립트 코드에 있는 url, api key 등의 값을 이 원본 코드에 대입해야 한다.)
 ```
 <html>
 <body>
@@ -521,23 +523,15 @@ void loop() {
 
 ### 실행 결과
 
+* 수집 된 데이터가 그래프로 성공적으로 그려졌다.
+
 ![image](https://github.com/user-attachments/assets/dc800793-b029-4cee-a4ae-5fd0e0188e46)
-
-
-
-
-
-
-
-
-
-
 
 
 
 ## (5) Firebase Hosting을 통한 웹 배포
 
-* 웹사이트를 호스팅하여 어디서는 조회할 수 있도록 하는 실습
+* 웹사이트를 호스팅하여 어디서든 접속 및 조회할 수 있도록 하는 실습
 
 # 3. 실습 진행 불가 상태
 실습이 아예 진행이 안 된다. 코드 문제인가 했는데 2주차에 있던 내장 LED 점멸 실습을 다시 해봤더니 반응이 아예 없다. 보드에 문제가 생긴 것으로 보인다. 문제가 해결되면 
