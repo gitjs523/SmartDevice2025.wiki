@@ -530,10 +530,63 @@ void loop() {
 
 
 ## (5) Firebase Hosting을 통한 웹 배포
-
 * 웹사이트를 호스팅하여 어디서든 접속 및 조회할 수 있도록 하는 실습
+### 실습 과정
+1. 'Firebase CLI'를 다운로드 한다.(C 드라이브의 영문 폴더에 다운로드)
+2. 다운 받은 후 실행하면 창이 뜨고 로그인 메시지가 발생한다. 구글 계정으로 로그인 한다.
 
-# 3. 실습 진행 불가 상태
-실습이 아예 진행이 안 된다. 코드 문제인가 했는데 2주차에 있던 내장 LED 점멸 실습을 다시 해봤더니 반응이 아예 없다. 보드에 문제가 생긴 것으로 보인다. 문제가 해결되면 
+![image](https://github.com/user-attachments/assets/e4e06d55-152f-449b-b6bb-0393b8239db8)
+
+![image](https://github.com/user-attachments/assets/4a255a0c-67d7-45c4-9108-bd728ddd4bf5)
+
+* 로그인 성공한 모습
+
+![image](https://github.com/user-attachments/assets/06b3f330-8d97-43bf-bdb8-eb90e06d74aa)
+
+3. 로그인이 완료되면 pdf 파일에 나온 명령어를 실행한다.
+
+* 명령어에 대한 설명
+
+![image](https://github.com/user-attachments/assets/c13df6e8-5b84-4609-b958-43484229dd35)
+
+* 명령어 실행
+
+![image](https://github.com/user-attachments/assets/17a48c10-9289-4b89-a614-0e1f2ea31c6d)
+
+4. 'firebase projects:list' 명령어 실행하여 프로젝트 리스트를 확인한다. 
+
+![image](https://github.com/user-attachments/assets/1d530042-2db1-4d3f-9525-b0ff6f84d237)
+
+5. 'firebase init' 명령어를 실행하여 프로젝트 및 'hosting' 설정을 진행한다.(방향키로 선택지를 고르고, 스페이스바로 원하는 항목을 체크하고, 엔터키로 확정한다.)
+
+![image](https://github.com/user-attachments/assets/6d232b13-55d3-47f6-bdf5-9eff76af8707)
+
+![image](https://github.com/user-attachments/assets/af1085bd-ac15-4000-a15b-cd5121bfb707)
+
+6. 'hosting'을 선택한 후, "Use an existing project"를 선택한다. 이후 "ESP32_LIGHT-SENSOR"를 선택한다.
+
+![image](https://github.com/user-attachments/assets/916378c9-1f58-426b-a71b-53eceed8ace6)
+
+![image](https://github.com/user-attachments/assets/0aac5094-6454-456e-b00a-c717cb43c048)
+
+7. 이후 나오는 3개의 질문은 강의 자료에 나온 대로 답한다.
+
+![image](https://github.com/user-attachments/assets/b8fe83a5-be07-407a-b560-193a65f78f77)
+
+8. 아까 진행한 4번째 실습인 "웹 앱 구현 및 데이터 시각화"를 진행할 때 작성한 index.html을 'd:\project\public' 폴더로 복사한다.(복사할 때 파일 덮어쓰기)
+9. 'firebase deploy' 명령어 사용하여 웹 앱 호스팅을 시작한다.
+
+![image](https://github.com/user-attachments/assets/d8870dc9-c287-498f-9a46-d117012dc08f)
+
+### 실행 결과
+
+* CLI 화면에 표시된 호스팅 URL을 브라우저에 입력해 주면 세계 어디서나 ESP32에서 보내는 빛 센서 값을 모니터링 할 수 있다.
+
+![image](https://github.com/user-attachments/assets/0888ce26-f6a0-4214-b9c9-a1700261aa0d)
+
+
+
+
+
 
 
