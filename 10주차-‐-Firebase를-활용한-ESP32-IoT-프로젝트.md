@@ -574,18 +574,20 @@ void loop() {
 ![image](https://github.com/user-attachments/assets/b8fe83a5-be07-407a-b560-193a65f78f77)
 
 8. 아까 진행한 4번째 실습인 "웹 앱 구현 및 데이터 시각화"를 진행할 때 작성한 index.html을 'd:\project\public' 폴더로 복사한다.(복사할 때 파일 덮어쓰기)
-9. 'firebase deploy' 명령어 사용하여 웹 앱 호스팅을 시작한다.
+9. 'firebase deploy' 명령어 사용하여 웹 앱 호스팅을 시작한다.(아래 이미지에 나오는 Hosting URL의 주소로 해당 웹 페이지에 접속한다.)
 
 ![image](https://github.com/user-attachments/assets/d8870dc9-c287-498f-9a46-d117012dc08f)
 
 ### 실행 결과
 
 * CLI 화면에 표시된 호스팅 URL을 브라우저에 입력해 주면 세계 어디서나 ESP32에서 보내는 빛 센서 값을 모니터링 할 수 있다.
+* 노트북에서 구글 크롬으로 접속한 이미지
 
 ![image](https://github.com/user-attachments/assets/0888ce26-f6a0-4214-b9c9-a1700261aa0d)
 
+* 모바일로 접속한 이미지
 
-
+![Screenshot_20250529_021834_Chrome](https://github.com/user-attachments/assets/f9900927-af26-480c-b81d-67143e78adf0)
 
 
 
