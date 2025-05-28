@@ -163,7 +163,7 @@ void loop() {
 https://github.com/user-attachments/assets/a737e5ab-9aed-4d8c-a138-817d31ad34df
 
 
-## (2) 빛 감지 센서 값 수집 및 로깅 (조도 센서로 인한 빛 감지) 실습
+## (2) 빛 감지 센서 값 수집 및 로깅 (조도 센서로 빛 감지) 실습
 * 조도 센서를 이용한 실습
 * 조도 센서가 감지한 값이 시리얼 모니터에 출력됨.
 
@@ -193,7 +193,8 @@ https://github.com/user-attachments/assets/51bac423-e5ad-44bc-b5c1-f1527a2544ad
 
 
 ## (3) 빛 감지 센서 값 수집 및 로깅(타임스탬프를 기반으로하여 데이터 베이스에 데이터로깅)
-
+* Firebase에서 'ESP32-LIGHT-SENSOR'라는 이름의 새로운 프로젝트를 만들기
+* 프로젝트 만든 후 실습1 때와 다른 새로운 url 경로와 api key 값 이용하여 실습
 
 > 사용한 코드
 ```
@@ -330,8 +331,14 @@ void loop() {
 }
 
 ```
+### 실행 결과
 
+* "unsigned long timerDelay = 60000;  //1 minutes" 본문 코드 중 이 코드로 인해 새로운 노드가 생기는 주기가 1분인 것으로 보인다.
+* 특정 시간마다 room1 폴더에 새로운 노드가 생긴다.
 
+![image](https://github.com/user-attachments/assets/3b478669-e10d-453e-a4c8-434e342b8ab0)
+
+![image](https://github.com/user-attachments/assets/3808ae2e-c12b-4f52-aeaa-bdc316c0bcb4)
 
 
 
