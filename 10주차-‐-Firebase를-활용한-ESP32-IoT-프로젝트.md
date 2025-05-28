@@ -344,7 +344,20 @@ void loop() {
 
 ## (4) 웹 앱 구현 및 데이터 시각화
 * 시간대별로 저장된 빛 센서의 변화량을 실시간으로 표시해주는 웹 앱을 만드는 실습
-* 코드는 제공받은 index.html 파일을 실행하여 나온 웹페이지에서 'CTRL + U' 키를 누르면 페이지의 원본이 나오는데 거기서 코드를 확인할 수 있다.
+* 코드는 제공 받은 index.html 파일을 실행하여 나온 웹페이지에서 'CTRL + U' 키를 누르면 페이지의 원본이 나오는데 거기서 코드를 확인할 수 있다.
+
+### 실습 과정
+1. 앱 설정 진입해서 앱 이름을 정하고 앱 등록(Register app) 버튼 클릭한다.
+2. "<script> 태그 사용" 선택 후 아래에 있는 코드 script 카피한다.
+3. 제공 받은 index.html 파일을 마이크로소프트 엣지나 구글 크롬 등으로 실행하여 나오는 페이지에서 'Ctrl + U'키로 웹페이지 원본 코드를 확보한다.
+
+![image](https://github.com/user-attachments/assets/e813f660-8463-4126-93f9-d2699271fa96)
+
+![image](https://github.com/user-attachments/assets/ca548d3d-f4c5-4922-8dbf-a42e9594d4d6)
+
+4. 메모장이나 기타 편집기에서 html 코드를 작성한다. 이때 웹페이지 원본 코드에 과정 2번에서 앱 등록 시 복사한 스크립트 코드의 정보를 집어넣는다.
+5. 작성한 코드를 index.html로 저장한다.
+6. 저장한 index.html을 실행하면 그래프가 그려져 있다.
 
 > 웹페이지 코드
 ```
@@ -506,7 +519,9 @@ void loop() {
 </html>
 ```
 
+### 실행 결과
 
+![image](https://github.com/user-attachments/assets/dc800793-b029-4cee-a4ae-5fd0e0188e46)
 
 
 
