@@ -20,6 +20,10 @@
 > Node.js를 먼저 설치한 후 Node-RED를 설치.
 * 동적 정보 표현을 위해 자바스크립트 인터프리터 언어 사용.
 * 대부분의 OS(Operating Ststem, 운영체제)에서 작동.
+
+
+
+
 # 2. Node-RED 실습
 ## (1) Node-RED 실행 기초 실습
 * Node-RED를 실행해보기
@@ -42,7 +46,20 @@
 
 
 
+## (2) inject 노드 실습
+* Node-RED를 이용한 실습해보기
+* inject 노드를 이용해 현재 시간을 출력해보기
+### 실습 과정
+1. 팔레트에서 inject 노드 드래그(드래그 시 timestamp로 바뀜)한 후 debug 노드 드래그
+2. 두 노드를 연결한 후 배포하기 클릭
 
+![image](https://github.com/user-attachments/assets/4f84a065-0948-4d4f-8273-b024d97da4f0)
+
+3. 배포한 후 inject 노드 옆에 버튼을 눌러 실행(이때 debug 노드의 옆에 버튼을 눌러 유효화된 상태여야 함.)
+
+### 실행 결과
+
+![image](https://github.com/user-attachments/assets/95cbc8e1-9226-4563-ac85-c1b6a49aa2ce)
 
 
 
