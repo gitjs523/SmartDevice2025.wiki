@@ -22,8 +22,18 @@
 * 대부분의 OS(Operating Ststem, 운영체제)에서 작동.
 # 2. Node-RED 실습
 ## (1)
+### 실습 과정
+1. Node.js 홈페이지 접속하여 Node.js 다운로드(주소: https://nodejs.org/ko)
+2. 명령 프롬프트(cmd) 실행
+3. 명령 프롬프트에 "npm install -g --unsafe-perm node-red" 입력 후 "node-red" 입력
 
+![image](https://github.com/user-attachments/assets/46846416-89c3-47de-b786-4fc1eadfc00e)
 
+![image](https://github.com/user-attachments/assets/da0bae64-0f23-4b7f-85eb-b8dd695d3971)
+
+4. 명령 프롬프트에서 받은 url 실행
+
+![image](https://github.com/user-attachments/assets/5301cf53-18f1-4058-8d86-7f5ba4bfc5af)
 
 
 
