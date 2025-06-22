@@ -59,7 +59,7 @@
 
 3. 배포한 후 inject 노드 옆에 버튼을 눌러 실행(이때 debug 노드의 옆에 버튼을 눌러 유효화된 상태여야 함.)
 
-### 실행 결과(1)
+### 실행 결과(1/3)
 
 ![image](https://github.com/user-attachments/assets/95cbc8e1-9226-4563-ac85-c1b6a49aa2ce)
 
@@ -76,7 +76,7 @@
 
 4. 다시 '배포하기' 버튼을 클릭하여 실행 및 결과 확인
 
-### 실행 결과(2)
+### 실행 결과(2/3)
 * 우측 아래에 "안녕하세요"가 출력된 것이 결과
 
 ![image](https://github.com/user-attachments/assets/eaeaf074-1ba3-4f63-814a-79bf68b62fe0)
@@ -89,14 +89,54 @@
 
 2. 다시 '배포하기' 버튼을 클릭하여 실행 및 결과 확인
 
-### 실행 결과
+### 실행 결과(3/3)
 * 1초 간격으로 결과 값이 나오고 있음
 
 ![image](https://github.com/user-attachments/assets/fa49ca88-adfa-4266-8b5d-a81073480b08)
 
 
 
-## (2)
+## (3) 메시지 객체와 debug 노드 실습
+* 메시지 객체(msg): Node-RED의 데이터 전달 기본 단위
+* Debug 노드: 디버그(debug)를 수행하는 노드
+> 디버그: 버그(프로그래밍에 발생하는 오류를 찾고 수정하는 행동
+
+### 메시지 객체 출력하기
+1. debug 노드 더블 클릭하여 노드 수정 창 열기(inject 노드는 반복 없음으로 수정했음)
+* inject 노드 수정한 정보
+
+![image](https://github.com/user-attachments/assets/47938ea8-c8fe-4407-8cef-45a19301b66b)
+
+2. 출력을 오브젝트로 변경 후 수정 완료
+
+![image](https://github.com/user-attachments/assets/abd1c578-1dab-4412-abd7-422776690480)
+
+![image](https://github.com/user-attachments/assets/11398ddc-a6de-49c6-bf09-38fe2f7534ae)
+
+3. 배포 후 실행
+
+### 실행 결과(1)
+
+![image](https://github.com/user-attachments/assets/30592f5c-9a55-4b31-9ea8-43f679a9e403)
+
+
+### 메시지 객체 속성 출력하기
+* debug 노드를 이용하여 msg 객체의 각 속성에 대한 값만 출력 가능
+1. inject 노드와 debug 노드를 적절히 수정
+* inject 노드
+![image](https://github.com/user-attachments/assets/36d91420-031a-4b6f-8cae-fa77dbbffa95)
+
+* debug 노드
+![image](https://github.com/user-attachments/assets/3c05f275-88e7-4fc6-b021-53da3d4f65a4)
+
+2. debug 노드 복사 및 붙여넣기(debug 노드를 3개로 만들기
+3. 붙여넣은 debug 노드 중 하나의 값을 'payload'에서 'topic'으로 수정
+4. 나머지 하나의 값을 '_msgid'로 수정
+5. 배포 후 실행
+
+### 실행 결과(2)
+
+![image](https://github.com/user-attachments/assets/fc38b37d-b21c-40aa-bada-76ef7ed68b85)
 
 
 
