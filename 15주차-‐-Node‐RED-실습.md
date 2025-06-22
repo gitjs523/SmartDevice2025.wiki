@@ -167,7 +167,7 @@
 
 3. function 노드를 inject 노드와 debug 노드 사이에 연결하고 배포하여 실행
 
-### 실행 결과(1)
+### 실행 결과(1/2)
 
 ![image](https://github.com/user-attachments/assets/3adc17a2-86b6-4802-9984-84f18a84b194)
 
@@ -184,7 +184,7 @@
 
 ![image](https://github.com/user-attachments/assets/f81e321b-50b8-4f28-9d55-68ce7419ef2e)
 
-### 실행 결과(2)
+### 실행 결과(2/2)
 
 ![image](https://github.com/user-attachments/assets/c3cb2a40-0927-4f0d-9889-0e1603a827f3)
 
