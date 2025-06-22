@@ -115,7 +115,7 @@
 
 3. 배포 후 실행
 
-### 실행 결과(1)
+### 실행 결과(1/2)
 
 ![image](https://github.com/user-attachments/assets/30592f5c-9a55-4b31-9ea8-43f679a9e403)
 
@@ -134,11 +134,23 @@
 4. 나머지 하나의 값을 '_msgid'로 수정
 5. 배포 후 실행
 
-### 실행 결과(2)
+### 실행 결과(2/2)
 
 ![image](https://github.com/user-attachments/assets/fc38b37d-b21c-40aa-bada-76ef7ed68b85)
 
 
+### debug 노드 비활성화
+* debug 노드 옆에 있는 버튼을 눌러 노드들의 활성 여부를 정할 수 있음.
+
+### 실행 결과
+* debug 노드 3개 중 아래에 있는 3번째 노드만 활성화한 상태.
+* inject 노드의 활성화 버튼을 계속 눌러도 3번째 노드의 결과만 출력됨.
+
+![image](https://github.com/user-attachments/assets/cfa55ca9-3c98-48b4-8615-a5893376fab9)
+
+
+
+## 
 
 
 
