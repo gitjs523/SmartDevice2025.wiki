@@ -115,7 +115,7 @@
 
 3. 배포 후 실행
 
-### 실행 결과(1/2)
+### 실행 결과(1/3)
 
 ![image](https://github.com/user-attachments/assets/30592f5c-9a55-4b31-9ea8-43f679a9e403)
 
@@ -134,7 +134,7 @@
 4. 나머지 하나의 값을 '_msgid'로 수정
 5. 배포 후 실행
 
-### 실행 결과(2/2)
+### 실행 결과(2/3)
 
 ![image](https://github.com/user-attachments/assets/fc38b37d-b21c-40aa-bada-76ef7ed68b85)
 
@@ -142,7 +142,7 @@
 ### debug 노드 비활성화
 * debug 노드 옆에 있는 버튼을 눌러 노드들의 활성 여부를 정할 수 있음.
 
-### 실행 결과
+### 실행 결과(3/3)
 * debug 노드 3개 중 아래에 있는 3번째 노드만 활성화한 상태.
 * inject 노드의 활성화 버튼을 계속 눌러도 3번째 노드의 결과만 출력됨.
 
@@ -150,7 +150,47 @@
 
 
 
-## 
+## (4) function 노드 실습
+* function 노드:
+    * JavaScript 언어를 사용하는 함수 블록. 
+    * 메세지 객체 전달받을 시 실행. 
+    * 최종적으로 msg 객체를 반환할 수도 안할 수도 있음.
+
+### 문자열 변경
+1. 팔레트의 '기능' 항목에서 function 노드 드래그하여 배치 후 inject 노드와 debug 노드도 배치
+* inject 노드
+![image](https://github.com/user-attachments/assets/ae5c1115-ef6f-4f88-be42-c23aa20f5a72)
+
+2. function 노드에 다음과 같이 입력(함수 언어는 JavaScript로 작성)
+
+![image](https://github.com/user-attachments/assets/4053e18f-a769-4fd5-97dc-27d88169dca7)
+
+3. function 노드를 inject 노드와 debug 노드 사이에 연결하고 배포하여 실행
+
+### 실행 결과(1)
+
+![image](https://github.com/user-attachments/assets/3adc17a2-86b6-4802-9984-84f18a84b194)
+
+
+
+### 덧셈 처리
+* msg 객체에 담긴 숫자를 변경해보기
+1. 새롭게 inject 노드, function 노드, debug 노드 배치
+2. inject 노드의 payload를 숫자로 변경
+
+![image](https://github.com/user-attachments/assets/63fa023f-afd0-4c80-9194-8dc07676ec6a)
+
+3. 다음과 같이 function 노드 수정 후 배포하여 실행
+
+![image](https://github.com/user-attachments/assets/f81e321b-50b8-4f28-9d55-68ce7419ef2e)
+
+### 실행 결과(2)
+
+![image](https://github.com/user-attachments/assets/c3cb2a40-0927-4f0d-9889-0e1603a827f3)
+
+* 추가) inject 노드를 추가로 연결하여 출력할 수 있음.
+
+![image](https://github.com/user-attachments/assets/53b77b5f-e929-49f2-bd1f-e3d0f8bfe1b7)
 
 
 
