@@ -47,9 +47,11 @@
 
 
 ## (2) inject 노드 실습
+* inject 노드: 주입하다의 의미를 가진 노드. 수동 또는 정기적으로 메시지 객체를 발생시켜 전송.
 * Node-RED를 이용한 실습해보기
 * inject 노드를 이용해 현재 시간을 출력해보기
-### 실습 과정
+
+### inject 노드 타임스탬프
 1. 팔레트에서 inject 노드 드래그(드래그 시 timestamp로 바뀜)한 후 debug 노드 드래그
 2. 두 노드를 연결한 후 배포하기 클릭
 
@@ -57,11 +59,44 @@
 
 3. 배포한 후 inject 노드 옆에 버튼을 눌러 실행(이때 debug 노드의 옆에 버튼을 눌러 유효화된 상태여야 함.)
 
-### 실행 결과
+### 실행 결과(1)
 
 ![image](https://github.com/user-attachments/assets/95cbc8e1-9226-4563-ac85-c1b6a49aa2ce)
 
 
+### 문자열 메시지 생성
+1. 타임스탬프 노드 더블 클릭
+2. 출력 값의 형식을 string으로 변환
+
+![image](https://github.com/user-attachments/assets/d886ddc2-0fa5-4f72-84a8-7d9c4e76b711)
+
+3. 문자열 입력한 후 수정 완료
+
+![image](https://github.com/user-attachments/assets/a38c08fd-8802-4bda-816a-4b4b1a81de2f)
+
+4. 다시 '배포하기' 버튼을 클릭하여 실행 및 결과 확인
+
+### 실행 결과(2)
+* 우측 아래에 "안녕하세요"가 출력된 것이 결과
+
+![image](https://github.com/user-attachments/assets/eaeaf074-1ba3-4f63-814a-79bf68b62fe0)
+
+
+### 메시지 자동 생성 설정
+1. 노드 수정에서 반복 항목에서 "지정한 시간간격" 선택 후 수정 완료
+
+![image](https://github.com/user-attachments/assets/2aab9d9a-9c5b-417a-8ab8-8e972a3b6626)
+
+2. 다시 '배포하기' 버튼을 클릭하여 실행 및 결과 확인
+
+### 실행 결과
+* 1초 간격으로 결과 값이 나오고 있음
+
+![image](https://github.com/user-attachments/assets/fa49ca88-adfa-4266-8b5d-a81073480b08)
+
+
+
+## (2)
 
 
 
