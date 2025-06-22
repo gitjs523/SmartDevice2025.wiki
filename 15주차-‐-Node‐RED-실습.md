@@ -21,7 +21,8 @@
 * 동적 정보 표현을 위해 자바스크립트 인터프리터 언어 사용.
 * 대부분의 OS(Operating Ststem, 운영체제)에서 작동.
 # 2. Node-RED 실습
-## (1)
+## (1) Node-RED 실행 기초 실습
+* Node-RED를 실행해보기
 ### 실습 과정
 1. Node.js 홈페이지 접속하여 Node.js 다운로드(주소: https://nodejs.org/ko)
 2. 명령 프롬프트(cmd) 실행
