@@ -75,8 +75,8 @@ void loop() {
 #include <AsyncTCP.h>
 #include <ESPAsyncWebServer.h>
 
-const char* ssid = "AndroidHotspot6532";
-const char* password = "js214311";
+const char* ssid = "YourSSID";
+const char* password = "YourPassword";
 
 String output2State = "off";
 
